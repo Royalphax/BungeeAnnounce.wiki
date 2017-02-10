@@ -1,0 +1,2 @@
+* If you find any bugs or issues, don't leave a bad rating, just private message me on the [spigot forum](https://www.spigotmc.org/forums/) and it'll be fixed as soon as possible. 
+* Have any suggestions? Leave them in the [discussion page](https://www.spigotmc.org/threads/bungee-announce-1-8-1-9-1-10-1-11.80464/) of the plugin, send me a private message using [twitter](https://twitter.com/AsynchronousVM) or contact me at roytreo28@gmail.com.
