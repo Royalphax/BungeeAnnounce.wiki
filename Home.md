@@ -16,12 +16,12 @@ Just read and follow steps listed in the `config.yml` file
 
 # Commands
 <> = required | () = permission​
-* /announce <announcement> (bungeecord.command.announce) ➽ Send an announcement on all servers.
-* /colorcode ➽ Display the color codes help.
-* /bwarn <message> (bungeecord.command.warn) ➽ Send a warn message on all servers.
-* /sendtitle <message> (bungeecord.command.sendtitle) ➽ Send a title to all players.
-* /sendaction <message> (bungeecord.command.sendaction) ➽ Send a message in action bar to all players.
-* /msg <player> <message> () ➽ Talk with players through servers. (You are able to change this command to /bmsg or whatever you want)
-* /ba:reload (bungeecord.command.reload) ➽ Reload the plugin's configuration.
+* `/announce <announcement>` (bungeecord.command.announce) ➽ Send an announcement on all servers.
+* `/colorcode` ➽ Display the color codes help.
+* `/bwarn <message>` (bungeecord.command.warn) ➽ Send a warn message on all servers.
+* `/sendtitle <message>` (bungeecord.command.sendtitle) ➽ Send a title to all players.
+* `/sendaction <message>` (bungeecord.command.sendaction) ➽ Send a message in action bar to all players.
+* `/msg <player> <message>` ➽ Talk with players through servers. (You are able to change this command to /bmsg or whatever you want)
+* `/ba:reload` (bungeecord.command.reload) ➽ Reload the plugin's configuration.
 
 <i>Note: Permissions have to be assigned to your group in the bungeecord configuration file.</i>
