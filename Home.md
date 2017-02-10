@@ -25,3 +25,6 @@ Just read and follow steps listed in the `config.yml` file
 * `/ba:reload` (bungeecord.command.reload) ➽ Reload the plugin's configuration.
 
 <i>Note: Permissions have to be assigned to your group in the bungeecord configuration file.</i>
+
+# Javadocs
+https://goo.gl/9jAQhJ — _link not always available_
