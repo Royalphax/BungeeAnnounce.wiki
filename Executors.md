@@ -12,16 +12,17 @@ We will take an example.
 
 See this announcement:
 `/announce You can click here::open_url::https://google.fr`
+
 Okey, before screaming <b>I DON'T UNDERSTAND</b>, rather look at that:
 
 This announcement is divided in 4 words.
-First one "_You_", Second one "_can_", Third one "_click_",... etc.
+First one "_You_", second one "_can_", third one "_click_",... etc.
 And each word can receive one executor.
 
 Now the word "_here_". It is divided in 3 parts
-First one "_here_" (the word who will be see by the player)
-Second one "_open_url_" (that's the executor's name)
-Third one "_https://google.fr_" (that's the executor's value, here, we have a URL)
+* First one "_here_" (the word who will be see by the player)
+* Second one "_open_url_" (that's the executor's name)
+* Third one "_https://google.fr_" (that's the executor's value, here, we have a URL)
 
 So when you want to create a click/hover event, you will ALWAYS need to specify that:
 `[WORD]::[EXECUTOR]::[VALUE]`
