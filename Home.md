@@ -1,7 +1,7 @@
 At first, i've created this plugin for more emancipation than `/alert`. Indeed, with command `/announce` you're able to send an announcement to all players on all of your bungee servers. Then, i've improved my plugin and now you can send a title or action or warn message. You can also create scheduled message to repeat every X seconds.
 
 Finally, you can specify on which server a message will be displayed. Moreover, you can create announcements which will be displayed only for players who have a specific permission <i>(you may need [BungeePEXBridge](https://www.spigotmc.org/resources/bungeepexbridge.10839/))</i>.
-You can also add your name in the config and specify that when you join a server it will be displayed a big title with written "Administrator (your name) joined !"​
+You can also add your name in the config and specify that when you join a server it will be displayed a big title with written "Administrator (your name) joined !"​.
 
 # Setup
 To setup the plugin, that's as usual:
@@ -12,7 +12,7 @@ To setup the plugin, that's as usual:
 * Then, Have Fun !
 
 # Configuration
-Just read and follow steps listed in the `config.yml` file
+Just read and follow steps listed in the `config.yml` file.
 
 # Commands
 <> = required | () = permission​
