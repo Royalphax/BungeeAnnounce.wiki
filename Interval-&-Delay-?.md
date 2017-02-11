@@ -14,10 +14,10 @@ Example:
 
 We will try to understand what it does line by line:
 
-1. This announcement is called 'announcement1'
-1. It will be broadcasted every 60 seconds
-1. The scheduled task that consist to broadcast it every 60 seconds will begin 10 seconds after the server has start
-1. The announcement will be "I am an announcement"
+1. This announcement is called 'announcement1'.
+1. It will be broadcasted every 60 seconds.
+1. The scheduled task that consist to broadcast it every 60 seconds will begin 10 seconds after the server has start.
+1. The announcement will be "I am an announcement".
 1. The announcement's type is "announce".
 1. This announcement will be displayed on all servers.
 
