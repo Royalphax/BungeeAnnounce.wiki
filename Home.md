@@ -19,7 +19,8 @@ Just read and follow steps listed in the `config.yml` file.
 * `/announce <announcement>` (bungeecord.command.announce) ➽ Send an announcement on all servers.
 * `/colorcode` ➽ Display the color codes help.
 * `/bwarn <message>` (bungeecord.command.warn) ➽ Send a warn message on all servers.
-* `/sendtitle <message>` (bungeecord.command.sendtitle) ➽ Send a title to all players.
+* `/sendsubtitle <fadeIn> <stay> <fadeOut> <message>` (bungeecord.command.sendsubtitle) ➽ Send a subtitle to all players.
+* `/sendtitle <fadeIn> <stay> <fadeOut> <message>` (bungeecord.command.sendtitle) ➽ Send a title to all players.
 * `/sendaction <message>` (bungeecord.command.sendaction) ➽ Send a message in action bar to all players.
 * `/msg <player> <message>` ➽ Talk with players through servers. (You are able to change this command to /bmsg or whatever you want)
 * `/ba:reload` (bungeecord.command.reload) ➽ Reload the plugin's configuration.
