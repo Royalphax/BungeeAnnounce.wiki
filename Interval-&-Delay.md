@@ -1,4 +1,4 @@
-You have some trouble with delay and interval ? No problem, i will try to explain in a better way how it works :
+You have some trouble with interval and delay ? Or you just want to learn more about them ? No problem, i will try to explain in a better way how it works :
 * interval — specify how many seconds the plugin have to wait before broadcast the message again.
 * delay — allows you to add a 'time lag' to a message. So if we have one message with a time lag of 10 seconds and another one with a time lag of 0, the first message will be broadcast 10 seconds after the second one, only if they have the same interval.
 
