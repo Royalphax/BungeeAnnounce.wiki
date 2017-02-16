@@ -12,7 +12,7 @@ To setup the plugin, that's as usual:
 * Then, Have Fun !
 
 # Configuration
-Just read and follow steps listed in the `config.yml` file.
+Have a look at this amazing web page that I've developed to help you to configure Bungee Announce: https://roytreo28.github.io/BungeeAnnounce/config-tool/
 
 # Commands
 <> = required | () = permission​
@@ -28,4 +28,4 @@ Just read and follow steps listed in the `config.yml` file.
 <i>Note: Permissions have to be assigned to your group in the bungeecord configuration file.</i>
 
 # Javadocs
-https://goo.gl/9jAQhJ — _link not always available_
+https://roytreo28.github.io/BungeeAnnounce/
