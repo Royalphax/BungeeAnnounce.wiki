@@ -28,7 +28,7 @@ So when you want to create a click/hover event, you will ALWAYS need to specify 
 `[WORD]::[EXECUTOR]::[VALUE]`
 
 Below, there is a list of all executors and the value that they need.
-<table">
+<table>
   <tr>
     <th>Action</th>
     <th>Executor</th> 
