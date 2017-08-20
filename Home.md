@@ -33,7 +33,7 @@ Hi developer! You're able to use my plugin to send announcement as in the follow
 BungeeAnnouncePlugin instanceAPI = BungeeAnnouncePlugin.getInstanceAPI();
 instanceAPI.send([...]);
 ```
-Learn more about the send method [here](https://roytreo28.github.io/BungeeAnnounce/javadoc/fr/asynchronous/bungeeannounce/BungeeAnnouncePlugin.html#send-fr.asynchronous.bungeeannounce.handler.AnnounceType-net.md_5.bungee.api.CommandSender-java.lang.String-java.util.List-boolean-java.lang.String-java.lang.Integer...-).
+Learn more about the send method [here](https://roytreo28.github.io/BungeeAnnounce/javadoc/fr/roytreo/bungeeannounce/BungeeAnnouncePlugin.html#send-fr.roytreo.bungeeannounce.handler.AnnounceType-net.md_5.bungee.api.CommandSender-java.lang.String-java.util.List-boolean-java.lang.String-java.lang.Integer...-).
 
 # Javadocs
 https://roytreo28.github.io/BungeeAnnounce/
