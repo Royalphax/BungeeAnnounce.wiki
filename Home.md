@@ -23,6 +23,7 @@ Have a look at this amazing web page that I've developed to help you to configur
 * `/sendtitle <fadeIn> <stay> <fadeOut> <message>` (bungeecord.command.sendtitle) ➽ Send a title to all players.
 * `/sendaction <message>` (bungeecord.command.sendaction) ➽ Send a message in action bar to all players.
 * `/msg <player> <message>` ➽ Talk with players through servers. (You are able to change this command to /bmsg or whatever you want)
+* `/reply <message>` ➽ Reply to the last player you talked with.
 * `/ba:reload` (bungeecord.command.reload) ➽ Reload the plugin's configuration.
 
 <i>Note: Permissions have to be assigned to your group in the bungeecord configuration file.</i>
