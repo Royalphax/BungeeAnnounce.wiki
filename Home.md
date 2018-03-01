@@ -22,18 +22,21 @@ Have a look at this amazing web page that I've developed to help you to configur
 * `/sendsubtitle <fadeIn> <stay> <fadeOut> <message>` (bungeecord.command.sendsubtitle) ➽ Send a subtitle to all players.
 * `/sendtitle <fadeIn> <stay> <fadeOut> <message>` (bungeecord.command.sendtitle) ➽ Send a title to all players.
 * `/sendaction <message>` (bungeecord.command.sendaction) ➽ Send a message in action bar to all players.
-* `/msg <player> <message>` ➽ Talk with players through servers. (You are able to change this command to /bmsg or whatever you want)
+* `/msg <player> <message>` ➽ Talk with players through servers. (You are able to change this command to /bmsg or whatever you want in config file. You can also put several commands by separating them with `,`)
 * `/reply <message>` ➽ Reply to the last player you talked with.
 * `/ba:reload` (bungeecord.command.reload) ➽ Reload the plugin's configuration.
+* `/forcebroadcast` (bungeecord.command.forcebroadcast) ➽ Force a scheduled announcement to be broadcasted.
 
 <i>Note: Permissions have to be assigned to your group in the bungeecord configuration file.</i>
 # Developers / API
 Hi developer! You're able to use my plugin to send announcement as in the following example:
 ```
-BungeeAnnouncePlugin instanceAPI = BungeeAnnouncePlugin.getInstanceAPI();
-instanceAPI.send([...]);
+AnnouncementManager.sendToServer([...])
+AnnouncementManager.sendToPlayer([...])
 ```
-Learn more about the send method [here](https://roytreo28.github.io/BungeeAnnounce/javadoc/fr/roytreo/bungeeannounce/BungeeAnnouncePlugin.html#send-fr.roytreo.bungeeannounce.handler.AnnounceType-net.md_5.bungee.api.CommandSender-java.lang.String-java.util.List-boolean-java.lang.String-java.lang.Integer...-).
+Just add my plugin to the librairies of your project and use the class `AnnouncementManager` located in `fr.roytreo.bungeeannounce.manager.AnnouncementManager`.
+
+To learn more about [`sendToServer`](https://roytreo28.github.io/BungeeAnnounce/javadoc/fr/roytreo/bungeeannounce/manager/AnnouncementManager.html#sendToServer-fr.roytreo.bungeeannounce.manager.AnnouncementManager-net.md_5.bungee.api.CommandSender-java.lang.String-java.util.List-boolean-java.lang.String-java.lang.Integer...-) & [`sendToPlayer`](https://roytreo28.github.io/BungeeAnnounce/javadoc/fr/roytreo/bungeeannounce/manager/AnnouncementManager.html#sendToPlayer-fr.roytreo.bungeeannounce.manager.AnnouncementManager-net.md_5.bungee.api.CommandSender-net.md_5.bungee.api.connection.ProxiedPlayer-java.lang.String-boolean-java.lang.Integer...-) methods, click on them to access the javadocs.
 
 # Javadocs
 https://roytreo28.github.io/BungeeAnnounce/
