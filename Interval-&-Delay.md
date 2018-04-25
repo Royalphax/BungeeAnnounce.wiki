@@ -1,6 +1,6 @@
 You have some trouble with interval and delay ? Or you just want to learn more about them ? No problem, i will try to explain in a better way how it works :
 * interval — specify how many seconds the plugin have to wait before broadcast the message again.
-* delay — allows you to add a 'time lag' to a message. So if we have one message with a time lag of 10 seconds and another one with a time lag of 0, the first message will be broadcast 10 seconds after the second one, only if they have the same interval.
+* delay — allows you to add a 'time lag' to a message. So if we have one message with a time lag of 10 seconds and another one with a time lag of 0, the first message will be broadcast 10 seconds after the second one _(note for pros : this is true only if they have the same interval)_.
 
 Example:
 
@@ -40,6 +40,6 @@ You can see that message 1 and message 2 are displayed every 20 seconds with a s
 So, message 1 will need to have an interval of 20 and a delay of 0.
 And message 2 will need to have an interval of 20 and a delay of 10.
 
-That's all about interval and delay. Never forget that it is by practising that you will reach your goal.
+That's all for the notions of interval and delay. Feel free to contact me if you have any more questions.
 
 ~Thanks for reading.
