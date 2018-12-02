@@ -24,7 +24,7 @@ Placeholder | Description | Example
 `%PLAYER_SERVER_MOTD%` | Concerned player server motd | A Minecraft server
 `%PLAYER_SERVER_ONLINE_PLAYERS%` | Concerned player server online players count | 73
 
-* Finally, the sender is the "entity" who sent / wrote the message. For an automatic message, the sender is the console. Either way, the player who did the command is the sender.
+* Finally, the sender is the "entity" who sent / wrote the message. For an automatic scheduled message, the sender is the console. Either way, the player who did the command is the sender.
 
 Placeholder | Description | Example
 ------------|-------------|---------
