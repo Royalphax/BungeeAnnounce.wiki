@@ -12,7 +12,7 @@ Placeholder | Description | Example
 `%RECEIVER_SERVER_MOTD%` | Receiver's server motd | A Minecraft server
 `%RECEIVER_SERVER_ONLINE_PLAYERS%` | Receiver's server online players count | 12
 
-* Then, the player is the player (lol) concerned by the message. For example, when somebody leaves your network, if you set up automatic disconnect messages, he is the "player concerned" by the message. I this case, the sender is the console and the receivers are the players who will see the disconnect message.
+* Then, the player is the player (lol) concerned by the message. For example, when somebody leaves your network, if you set up automatic disconnect messages, he is the "player concerned" by the message. In this case, the sender is the console and the receivers are the players who will see the disconnect message.
 
 Placeholder | Description | Example
 ------------|-------------|---------
