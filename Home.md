@@ -12,7 +12,7 @@ To setup the plugin, that's as usual:
 * Then, Have Fun !
 
 # Configuration
-Have a look at this amazing web page that I've developed to help you to configure Bungee Announce: https://roytreo28.github.io/BungeeAnnounce/config-tool/
+Have a look at this amazing web page that I've developed to help you to configure Bungee Announce: https://royalphax.github.io/BungeeAnnounce/config-tool/
 
 # Commands
 <> = required | () = permission​
