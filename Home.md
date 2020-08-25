@@ -34,9 +34,9 @@ Hi developer! You're able to use my plugin to send announcement as in the follow
 AnnouncementManager.sendToServer([...])
 AnnouncementManager.sendToPlayer([...])
 ```
-Just add my plugin to the librairies of your project and use the class `AnnouncementManager` located in `fr.roytreo.bungeeannounce.manager.AnnouncementManager`.
+Just add my plugin to the librairies of your project and use the class `AnnouncementManager` located in `fr.royalpha.bungeeannounce.manager.AnnouncementManager`.
 
-To learn more about [`sendToServer`](https://roytreo28.github.io/BungeeAnnounce/javadoc/fr/roytreo/bungeeannounce/manager/AnnouncementManager.html#sendToServer-fr.roytreo.bungeeannounce.manager.AnnouncementManager-net.md_5.bungee.api.CommandSender-java.lang.String-java.util.List-boolean-java.lang.String-java.lang.Integer...-) & [`sendToPlayer`](https://roytreo28.github.io/BungeeAnnounce/javadoc/fr/roytreo/bungeeannounce/manager/AnnouncementManager.html#sendToPlayer-fr.roytreo.bungeeannounce.manager.AnnouncementManager-net.md_5.bungee.api.CommandSender-net.md_5.bungee.api.connection.ProxiedPlayer-java.lang.String-boolean-java.lang.Integer...-) methods, click on them to access the javadocs.
+To learn more about [`sendToServer`](https://royalphax.github.io/BungeeAnnounce/javadoc/fr/roytreo/bungeeannounce/manager/AnnouncementManager.html#sendToServer-fr.royalpha.bungeeannounce.manager.AnnouncementManager-net.md_5.bungee.api.CommandSender-java.lang.String-java.util.List-boolean-java.lang.String-java.lang.Integer...-) & [`sendToPlayer`](https://royalphax.github.io/BungeeAnnounce/javadoc/fr/roytreo/bungeeannounce/manager/AnnouncementManager.html#sendToPlayer-fr.royalpha.bungeeannounce.manager.AnnouncementManager-net.md_5.bungee.api.CommandSender-net.md_5.bungee.api.connection.ProxiedPlayer-java.lang.String-boolean-java.lang.Integer...-) methods, click on them to access the javadocs.
 
 # Javadocs
-https://roytreo28.github.io/BungeeAnnounce/
+https://royalphax.github.io/BungeeAnnounce/
