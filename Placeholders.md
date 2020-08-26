@@ -41,6 +41,7 @@ Placeholder | Description | Example
 Placeholder | Description | Example
 ------------|-------------|---------
 `%BUNGEE_ONLINE_PLAYERS%` | Number of connected players on the bungeecord network | 1216
+`[ln]` | Used to go to the next line | `Hello[ln]Bob` will result in : <br/>Hello<br/>Bob
 
 
  
