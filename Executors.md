@@ -84,7 +84,7 @@ To conclude, there is a last example:
 
 And its result: 
 
-![](http://image.noelshack.com/fichiers/2016/30/1469609172-2016-07-27-10-44-45.png)
+*Image link broken*
 
 
 So, voila! That's all you have to know about executors in Bungee Announce. 
